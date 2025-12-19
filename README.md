@@ -1,0 +1,1 @@
+This is my first project as part of The Odin Project. Its basic foundation stuff. I'll be doing a basic html page about recipes. This will prove that I have learned basic HTML skills.
